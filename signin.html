@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In - TravelApp</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light d-flex align-items-center min-vh-100 py-5">
+
+    <main class="container">
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card shadow border-0 p-4">
+                    <div class="text-center mb-4">
+                        <h2 class="fw-bold text-primary">Welcome Back</h2>
+                        <p class="text-muted">Sign in to your account</p>
+                    </div>
+
+                
+                    <div id="globalAuthFeedback" class="alert d-none mb-3" role="alert"></div>
+
+                    
+
+                    <form id="signinForm" novalidate>
+                    
+                        <div class="mb-3">
+                            <label for="signinEmail" class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="signinEmail" placeholder="example@mail.com" required>
+                            <div class="error-feedback" id="signinEmailError"></div>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="signinPassword" class="form-label">Password</label>
+                            <div class="input-group">
+                                <input type="password" class="form-control togglable-password" id="signinPassword" placeholder="Enter your password" required>
+                                <button class="btn btn-outline-secondary password-toggle" type="button">
+                                    <i class="bi bi-eye"></i>
+                                </button>
+                            </div>
+                            <div class="error-feedback" id="signinPasswordError"></div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100 py-2 fw-semibold">Sign In</button>
+                    </form>
+
+                    <div class="text-center mt-4">
+                        <p class="mb-0 text-muted">Don't have an account? <a href="SignUp.html" class="text-primary text-decoration-none fw-semibold">Sign Up</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/index.js"></script>
+</body>
+</html>

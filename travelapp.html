@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel App | Explore the World</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Travel<span>App</span></div>
+            <input type="checkbox" id="check">
+            <label for="check" class="checkbtn">
+                <i class="fas fa-bars"></i>
+            </label>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Discover the World with Us</h1>
+                <p>Plan your perfect trip with ease and confidence.</p>
+                <a href="#destinations" class="cta-btn">Start Exploring</a>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <h2>Why Choose Us?</h2>
+            <p class="mission">Our mission is to make travel accessible and stress-free for everyone.</p>
+            <div class="feature-container">
+                <div class="feature-item">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <h3>Smart Itineraries</h3>
+                    <p>Get AI-powered travel plans tailored just for you.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-wallet"></i>
+                    <h3>Best Deals</h3>
+                    <p>Exclusive discounts on flights and luxury stays.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="destinations" class="destinations">
+            <h2>Popular Destinations</h2>
+            <div class="dest-grid">
+                <div class="dest-card">
+                    <img src="images/image1.jpg" alt="Paris">
+                    <h3>Paris, France</h3>
+                    <p>The city of lights and world-class art.</p>
+                </div>
+                <div class="dest-card">
+                    <img src="images/image2.jpg" alt="Bali">
+                    <h3>Dubai,UAE</h3>
+                    <p>Experience the city of luxury, where innovation meets unforgettable adventures.</p>
+                </div>
+                <div class="dest-card">
+                    <img src="images/image3.jpg" alt="Kyoto">
+                    <h3>Kashmir, India</h3>
+                    <p>Experience the heaven on earth.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2>Contact Us</h2>
+            <form action="#" method="POST" class="contact-form">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" required></textarea>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Travel App. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
